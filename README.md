@@ -57,11 +57,14 @@ Sample dataset:
 
 ## Screenshots
 
-Add screenshots of:
-- Original lead dataset
-- Cleaned lead dataset
-- SmartLead dashboard
-- New lead entry workflow
+### Cleaned Lead Data
+![Cleaned Leads](Cleaned%20Leads.png)
+
+### Automated Dashboard
+![Dashboard](Dashboard.png)
+
+### New Lead Entry
+![Lead Entry](Lead%20Entry.png)
 
 ## Project Purpose
 
