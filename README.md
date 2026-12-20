@@ -72,6 +72,6 @@ This project demonstrates practical spreadsheet automation, data cleaning, dupli
 
 ## Author
 
-Yuga
+Yugendra
 
 **Project status:** Working portfolio demonstration. Results should be validated in the deployed spreadsheet before production use.
